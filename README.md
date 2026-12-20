@@ -6,7 +6,7 @@ Refer also to [`foundation-i18n`](https://tquadrat.github.io/foundation-i18n/)
 
 - [Javadoc Reference](https://tquadrat.github.io/foundation-i18n-ap/javadoc/index.html)
 
-The current version for the annotation processor is 0.25.16.
+The current version for the annotation processor is 0.25.17.
 
 ---  
-Last updated: 2026-12-17T10:19:03.203986342+01:00[Europe/Berlin]
+Last updated: 2026-12-20T13:50:53.366935325+01:00[Europe/Berlin]
