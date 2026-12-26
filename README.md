@@ -9,4 +9,4 @@ Refer also to [`foundation-i18n`](https://tquadrat.github.io/foundation-i18n/)
 The current version for the annotation processor is 0.25.17.
 
 ---  
-Last updated: 2026-12-25T12:56:38.607491094+01:00[Europe/Berlin]
+Last updated: 2026-12-26T17:36:35.063341084+01:00[Europe/Berlin]
